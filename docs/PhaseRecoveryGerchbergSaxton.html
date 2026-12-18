@@ -6,7 +6,7 @@
   <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>7.6.1. Phase recovery using Gerchberg Saxton iteration. &mdash; LightPipes for Python 2.1.5 documentation</title>
+  <title>7.7.1. Phase recovery using Gerchberg Saxton iteration. &mdash; LightPipes for Python 2.1.5 documentation</title>
       <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
       <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
       <link rel="stylesheet" type="text/css" href="_static/plot_directive.css?v=7f9a90b1" />
@@ -20,8 +20,8 @@
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="next" title="7.7.1. Zernike aberrations." href="ZernikeAberrations.html" />
-    <link rel="prev" title="7.5.8. Gauss TEM00 mode described with geometric optics." href="resonator_geometric_optics.html" /> 
+    <link rel="next" title="7.8.1. Zernike aberrations." href="ZernikeAberrations.html" />
+    <link rel="prev" title="7.6.8. Gauss TEM00 mode described with geometric optics." href="resonator_geometric_optics.html" /> 
 </head>
 
 <body class="wy-body-for-nav"> 
@@ -57,14 +57,15 @@
 <li class="toctree-l2"><a class="reference internal" href="examples.html#diffraction-examples">7.2. Diffraction examples.</a></li>
 <li class="toctree-l2"><a class="reference internal" href="examples.html#non-diffracting-airy-beams">7.3. Non-diffracting Airy beams.</a></li>
 <li class="toctree-l2"><a class="reference internal" href="examples.html#non-diffractive-bessel-beam">7.4. Non-diffractive Bessel beam.</a></li>
-<li class="toctree-l2"><a class="reference internal" href="examples.html#laser-examples">7.5. Laser examples.</a></li>
-<li class="toctree-l2 current"><a class="reference internal" href="examples.html#phase-recovery">7.6. Phase recovery.</a><ul class="current">
-<li class="toctree-l3 current"><a class="current reference internal" href="#">7.6.1. Phase recovery using Gerchberg Saxton iteration.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples.html#non-diffractive-parabolic-beam">7.5. Non-diffractive parabolic beam.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples.html#laser-examples">7.6. Laser examples.</a></li>
+<li class="toctree-l2 current"><a class="reference internal" href="examples.html#phase-recovery">7.7. Phase recovery.</a><ul class="current">
+<li class="toctree-l3 current"><a class="current reference internal" href="#">7.7.1. Phase recovery using Gerchberg Saxton iteration.</a></li>
 </ul>
 </li>
-<li class="toctree-l2"><a class="reference internal" href="examples.html#zernike-aberration">7.7. Zernike aberration.</a></li>
-<li class="toctree-l2"><a class="reference internal" href="examples.html#graded-index-media-grin">7.8. Graded index media GRIN.</a></li>
-<li class="toctree-l2"><a class="reference internal" href="examples.html#fourier-optics">7.9. Fourier optics.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples.html#zernike-aberration">7.8. Zernike aberration.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples.html#graded-index-media-grin">7.9. Graded index media GRIN.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples.html#fourier-optics">7.10. Fourier optics.</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="computerprac.html">8. Computer practical.</a></li>
@@ -88,7 +89,7 @@
   <ul class="wy-breadcrumbs">
       <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
           <li class="breadcrumb-item"><a href="examples.html"><span class="section-number">7. </span>Examples.</a></li>
-      <li class="breadcrumb-item active"><span class="section-number">7.6.1. </span>Phase recovery using Gerchberg Saxton iteration.</li>
+      <li class="breadcrumb-item active"><span class="section-number">7.7.1. </span>Phase recovery using Gerchberg Saxton iteration.</li>
       <li class="wy-breadcrumbs-aside">
             <a href="_sources/PhaseRecoveryGerchbergSaxton.rst.txt" rel="nofollow"> View page source</a>
       </li>
@@ -99,7 +100,7 @@
            <div itemprop="articleBody">
              
   <section id="phase-recovery-using-gerchberg-saxton-iteration">
-<h1><span class="section-number">7.6.1. </span>Phase recovery using Gerchberg Saxton iteration.<a class="headerlink" href="#phase-recovery-using-gerchberg-saxton-iteration" title="Link to this heading"></a></h1>
+<h1><span class="section-number">7.7.1. </span>Phase recovery using Gerchberg Saxton iteration.<a class="headerlink" href="#phase-recovery-using-gerchberg-saxton-iteration" title="Link to this heading"></a></h1>
 <p>(<a class="reference download internal" download="" href="_downloads/26dd8e1463dc1011420b86f0834b3121/PhaseRecovery.py"><code class="xref download docutils literal notranslate"><span class="pre">Source</span> <span class="pre">code</span></code></a>, <a class="reference download internal" download="" href="_downloads/76b90975f20b8cd86ccf7de70b483fc4/PhaseRecovery.png"><code class="xref download docutils literal notranslate"><span class="pre">png</span></code></a>, <a class="reference download internal" download="" href="_downloads/a2c47ed281670af285d0c7e9ea58548b/PhaseRecovery.hires.png"><code class="xref download docutils literal notranslate"><span class="pre">hires.png</span></code></a>, <a class="reference download internal" download="" href="_downloads/c68903977f6c06de2b2c63555d4b7a94/PhaseRecovery.pdf"><code class="xref download docutils literal notranslate"><span class="pre">pdf</span></code></a>)</p>
 <figure class="align-default">
 <img alt="_images/PhaseRecovery.png" class="plot-directive" src="_images/PhaseRecovery.png" />
@@ -110,15 +111,15 @@
            </div>
           </div>
           <footer><div class="rst-footer-buttons" role="navigation" aria-label="Footer">
-        <a href="resonator_geometric_optics.html" class="btn btn-neutral float-left" title="7.5.8. Gauss TEM00 mode described with geometric optics." accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
-        <a href="ZernikeAberrations.html" class="btn btn-neutral float-right" title="7.7.1. Zernike aberrations." accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
+        <a href="resonator_geometric_optics.html" class="btn btn-neutral float-left" title="7.6.8. Gauss TEM00 mode described with geometric optics." accesskey="p" rel="prev"><span class="fa fa-arrow-circle-left" aria-hidden="true"></span> Previous</a>
+        <a href="ZernikeAberrations.html" class="btn btn-neutral float-right" title="7.8.1. Zernike aberrations." accesskey="n" rel="next">Next <span class="fa fa-arrow-circle-right" aria-hidden="true"></span></a>
     </div>
 
   <hr/>
 
   <div role="contentinfo">
     <p>&#169; Copyright 2017, Fred van Goor.
-      <span class="lastupdated">Last updated on Feb 26, 2026.
+      <span class="lastupdated">Last updated on Dec 18, 2026.
       </span></p>
   </div>
 

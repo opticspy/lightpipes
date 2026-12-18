@@ -72,11 +72,12 @@
 <li class="toctree-l2"><a class="reference internal" href="examples.html#diffraction-examples">7.2. Diffraction examples.</a></li>
 <li class="toctree-l2"><a class="reference internal" href="examples.html#non-diffracting-airy-beams">7.3. Non-diffracting Airy beams.</a></li>
 <li class="toctree-l2"><a class="reference internal" href="examples.html#non-diffractive-bessel-beam">7.4. Non-diffractive Bessel beam.</a></li>
-<li class="toctree-l2"><a class="reference internal" href="examples.html#laser-examples">7.5. Laser examples.</a></li>
-<li class="toctree-l2"><a class="reference internal" href="examples.html#phase-recovery">7.6. Phase recovery.</a></li>
-<li class="toctree-l2"><a class="reference internal" href="examples.html#zernike-aberration">7.7. Zernike aberration.</a></li>
-<li class="toctree-l2"><a class="reference internal" href="examples.html#graded-index-media-grin">7.8. Graded index media GRIN.</a></li>
-<li class="toctree-l2"><a class="reference internal" href="examples.html#fourier-optics">7.9. Fourier optics.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples.html#non-diffractive-parabolic-beam">7.5. Non-diffractive parabolic beam.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples.html#laser-examples">7.6. Laser examples.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples.html#phase-recovery">7.7. Phase recovery.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples.html#zernike-aberration">7.8. Zernike aberration.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples.html#graded-index-media-grin">7.9. Graded index media GRIN.</a></li>
+<li class="toctree-l2"><a class="reference internal" href="examples.html#fourier-optics">7.10. Fourier optics.</a></li>
 </ul>
 </li>
 <li class="toctree-l1"><a class="reference internal" href="computerprac.html">8. Computer practical.</a></li>
@@ -184,11 +185,11 @@ propagation distance enlarges the pattern.</p>
 <span class="linenos">33</span><span class="n">x</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">linspace</span><span class="p">(</span><span class="o">-</span><span class="n">size</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span> <span class="n">size</span><span class="o">/</span><span class="mi">2</span><span class="p">,</span> <span class="n">N</span><span class="p">)</span> <span class="o">/</span> <span class="n">mm</span>
 <span class="linenos">34</span>
 <span class="linenos">35</span><span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">6</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
-<span class="linenos">36</span><span class="n">plt</span><span class="o">.</span><span class="n">imshow</span><span class="p">(</span><span class="n">I</span><span class="p">,</span> <span class="n">extent</span><span class="o">=</span><span class="p">[</span><span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">x</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">],</span> <span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">x</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]],</span> <span class="n">cmap</span><span class="o">=</span><span class="s1">&#39;inferno&#39;</span><span class="p">)</span>
-<span class="linenos">37</span><span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">&#39;x (mm)&#39;</span><span class="p">)</span>
-<span class="linenos">38</span><span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">&#39;y (mm)&#39;</span><span class="p">)</span>
-<span class="linenos">39</span><span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;Young&#39;s Double-Slit Interference at z = 1 m&quot;</span><span class="p">)</span>
-<span class="linenos">40</span><span class="n">plt</span><span class="o">.</span><span class="n">colorbar</span><span class="p">(</span><span class="n">label</span><span class="o">=</span><span class="s1">&#39;Normalized intensity&#39;</span><span class="p">)</span>
+<span class="linenos">36</span><span class="n">plt</span><span class="o">.</span><span class="n">imshow</span><span class="p">(</span><span class="n">I</span><span class="p">,</span> <span class="n">extent</span><span class="o">=</span><span class="p">[</span><span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">x</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">],</span> <span class="n">x</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">x</span><span class="p">[</span><span class="o">-</span><span class="mi">1</span><span class="p">]],</span> <span class="n">cmap</span><span class="o">=</span><span class="s1">'inferno'</span><span class="p">)</span>
+<span class="linenos">37</span><span class="n">plt</span><span class="o">.</span><span class="n">xlabel</span><span class="p">(</span><span class="s1">'x (mm)'</span><span class="p">)</span>
+<span class="linenos">38</span><span class="n">plt</span><span class="o">.</span><span class="n">ylabel</span><span class="p">(</span><span class="s1">'y (mm)'</span><span class="p">)</span>
+<span class="linenos">39</span><span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">"Young's Double-Slit Interference at z = 1 m"</span><span class="p">)</span>
+<span class="linenos">40</span><span class="n">plt</span><span class="o">.</span><span class="n">colorbar</span><span class="p">(</span><span class="n">label</span><span class="o">=</span><span class="s1">'Normalized intensity'</span><span class="p">)</span>
 <span class="linenos">41</span><span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
 </pre></div>
 </div>
@@ -216,11 +217,11 @@ fringes become more clearly defined.</p>
 <p>The following python script simulates the interference from two small holes:</p>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">LightPipes</span><span class="w"> </span><span class="kn">import</span> <span class="o">*</span>
 <span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
-<span class="sd">&quot;&quot;&quot;</span>
-<span class="sd">    Young&#39;s experiment.</span>
+<span class="sd">"""</span>
+<span class="sd">    Young's experiment.</span>
 <span class="sd">    Two holes with radii, R, separated by, d, in a screen are illuminated by a plane wave. The interference pattern</span>
 <span class="sd">    at a distance, z, behind the screen is calculated.</span>
-<span class="sd">&quot;&quot;&quot;</span>
+<span class="sd">"""</span>
 <span class="n">wavelength</span><span class="o">=</span><span class="mi">5</span><span class="o">*</span><span class="n">um</span>
 <span class="n">size</span><span class="o">=</span><span class="mf">20.0</span><span class="o">*</span><span class="n">mm</span>
 <span class="n">N</span><span class="o">=</span><span class="mi">500</span>
@@ -235,24 +236,24 @@ fringes become more clearly defined.</p>
 <span class="n">F</span><span class="o">=</span><span class="n">Fresnel</span><span class="p">(</span><span class="n">z</span><span class="p">,</span><span class="n">F</span><span class="p">)</span>
 <span class="n">I</span><span class="o">=</span><span class="n">Intensity</span><span class="p">(</span><span class="mi">2</span><span class="p">,</span><span class="n">F</span><span class="p">)</span>
 
-<span class="n">s1</span> <span class="o">=</span>    <span class="sa">r</span><span class="s1">&#39;LightPipes for Python &#39;</span> <span class="o">+</span> <span class="n">LPversion</span> <span class="o">+</span> <span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span>
-<span class="n">s2</span> <span class="o">=</span>    <span class="sa">r</span><span class="s1">&#39;Young.py&#39;</span><span class="o">+</span> <span class="s1">&#39;</span><span class="se">\n\n</span><span class="s1">&#39;</span>\
-        <span class="sa">f</span><span class="s1">&#39;size = </span><span class="si">{</span><span class="n">size</span><span class="o">/</span><span class="n">mm</span><span class="si">:</span><span class="s1">4.2f</span><span class="si">}</span><span class="s1"> mm&#39;</span> <span class="o">+</span> <span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span>\
-        <span class="sa">f</span><span class="s1">&#39;$</span><span class="se">\\</span><span class="s1">lambda$ = </span><span class="si">{</span><span class="n">wavelength</span><span class="o">/</span><span class="n">um</span><span class="si">:</span><span class="s1">4.2f</span><span class="si">}</span><span class="s1"> $</span><span class="se">\\</span><span class="s1">mu$m&#39;</span> <span class="o">+</span> <span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span>\
-        <span class="sa">f</span><span class="s1">&#39;N = </span><span class="si">{</span><span class="n">N</span><span class="si">:</span><span class="s1">d</span><span class="si">}</span><span class="s1">&#39;</span> <span class="o">+</span> <span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span>\
-        <span class="sa">f</span><span class="s1">&#39;d = </span><span class="si">{</span><span class="n">d</span><span class="o">/</span><span class="n">mm</span><span class="si">:</span><span class="s1">4.2f</span><span class="si">}</span><span class="s1"> mm distance between the holes&#39;</span> <span class="o">+</span> <span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span>\
-        <span class="sa">f</span><span class="s1">&#39;R = </span><span class="si">{</span><span class="n">R</span><span class="o">/</span><span class="n">mm</span><span class="si">:</span><span class="s1">4.2f</span><span class="si">}</span><span class="s1"> mm radius of the holes&#39;</span> <span class="o">+</span> <span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span>\
-        <span class="sa">f</span><span class="s1">&#39;z = </span><span class="si">{</span><span class="n">z</span><span class="o">/</span><span class="n">mm</span><span class="si">:</span><span class="s1">4.2f</span><span class="si">}</span><span class="s1"> mm distance to screen&#39;</span> <span class="o">+</span> <span class="s1">&#39;</span><span class="se">\n</span><span class="s1">&#39;</span>\
-        <span class="sa">r</span><span class="s1">&#39;${\copyright}$ Fred van Goor, June 2020&#39;</span>
+<span class="n">s1</span> <span class="o">=</span>    <span class="sa">r</span><span class="s1">'LightPipes for Python '</span> <span class="o">+</span> <span class="n">LPversion</span> <span class="o">+</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span>
+<span class="n">s2</span> <span class="o">=</span>    <span class="sa">r</span><span class="s1">'Young.py'</span><span class="o">+</span> <span class="s1">'</span><span class="se">\n\n</span><span class="s1">'</span>\
+        <span class="sa">f</span><span class="s1">'size = </span><span class="si">{</span><span class="n">size</span><span class="o">/</span><span class="n">mm</span><span class="si">:</span><span class="s1">4.2f</span><span class="si">}</span><span class="s1"> mm'</span> <span class="o">+</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span>\
+        <span class="sa">f</span><span class="s1">'$</span><span class="se">\\</span><span class="s1">lambda$ = </span><span class="si">{</span><span class="n">wavelength</span><span class="o">/</span><span class="n">um</span><span class="si">:</span><span class="s1">4.2f</span><span class="si">}</span><span class="s1"> $</span><span class="se">\\</span><span class="s1">mu$m'</span> <span class="o">+</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span>\
+        <span class="sa">f</span><span class="s1">'N = </span><span class="si">{</span><span class="n">N</span><span class="si">:</span><span class="s1">d</span><span class="si">}</span><span class="s1">'</span> <span class="o">+</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span>\
+        <span class="sa">f</span><span class="s1">'d = </span><span class="si">{</span><span class="n">d</span><span class="o">/</span><span class="n">mm</span><span class="si">:</span><span class="s1">4.2f</span><span class="si">}</span><span class="s1"> mm distance between the holes'</span> <span class="o">+</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span>\
+        <span class="sa">f</span><span class="s1">'R = </span><span class="si">{</span><span class="n">R</span><span class="o">/</span><span class="n">mm</span><span class="si">:</span><span class="s1">4.2f</span><span class="si">}</span><span class="s1"> mm radius of the holes'</span> <span class="o">+</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span>\
+        <span class="sa">f</span><span class="s1">'z = </span><span class="si">{</span><span class="n">z</span><span class="o">/</span><span class="n">mm</span><span class="si">:</span><span class="s1">4.2f</span><span class="si">}</span><span class="s1"> mm distance to screen'</span> <span class="o">+</span> <span class="s1">'</span><span class="se">\n</span><span class="s1">'</span>\
+        <span class="sa">r</span><span class="s1">'${\copyright}$ Fred van Goor, June 2020'</span>
 
 <span class="n">fig</span><span class="o">=</span><span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">9</span><span class="p">,</span><span class="mi">9</span><span class="p">));</span>
-<span class="n">ax1</span> <span class="o">=</span> <span class="n">fig</span><span class="o">.</span><span class="n">add_subplot</span><span class="p">(</span><span class="mi">211</span><span class="p">);</span><span class="n">ax1</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s1">&#39;off&#39;</span><span class="p">)</span>
-<span class="n">ax2</span> <span class="o">=</span> <span class="n">fig</span><span class="o">.</span><span class="n">add_subplot</span><span class="p">(</span><span class="mi">212</span><span class="p">);</span><span class="n">ax2</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s1">&#39;off&#39;</span><span class="p">)</span>
+<span class="n">ax1</span> <span class="o">=</span> <span class="n">fig</span><span class="o">.</span><span class="n">add_subplot</span><span class="p">(</span><span class="mi">211</span><span class="p">);</span><span class="n">ax1</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s1">'off'</span><span class="p">)</span>
+<span class="n">ax2</span> <span class="o">=</span> <span class="n">fig</span><span class="o">.</span><span class="n">add_subplot</span><span class="p">(</span><span class="mi">212</span><span class="p">);</span><span class="n">ax2</span><span class="o">.</span><span class="n">axis</span><span class="p">(</span><span class="s1">'off'</span><span class="p">)</span>
 
-<span class="n">ax1</span><span class="o">.</span><span class="n">imshow</span><span class="p">(</span><span class="n">I</span><span class="p">,</span><span class="n">cmap</span><span class="o">=</span><span class="s1">&#39;rainbow&#39;</span><span class="p">);</span><span class="n">ax1</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s1">&#39;intensity pattern&#39;</span><span class="p">)</span>
+<span class="n">ax1</span><span class="o">.</span><span class="n">imshow</span><span class="p">(</span><span class="n">I</span><span class="p">,</span><span class="n">cmap</span><span class="o">=</span><span class="s1">'rainbow'</span><span class="p">);</span><span class="n">ax1</span><span class="o">.</span><span class="n">set_title</span><span class="p">(</span><span class="s1">'intensity pattern'</span><span class="p">)</span>
 
 
-<span class="n">ax2</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span><span class="mf">1.0</span><span class="p">,</span><span class="n">s1</span><span class="p">,</span><span class="n">fontsize</span><span class="o">=</span><span class="mi">12</span><span class="p">,</span> <span class="n">fontweight</span><span class="o">=</span><span class="s1">&#39;bold&#39;</span><span class="p">)</span>
+<span class="n">ax2</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span><span class="mf">1.0</span><span class="p">,</span><span class="n">s1</span><span class="p">,</span><span class="n">fontsize</span><span class="o">=</span><span class="mi">12</span><span class="p">,</span> <span class="n">fontweight</span><span class="o">=</span><span class="s1">'bold'</span><span class="p">)</span>
 <span class="n">ax2</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="mf">0.0</span><span class="p">,</span><span class="mf">0.5</span><span class="p">,</span><span class="n">s2</span><span class="p">)</span>
 
 <span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
@@ -278,7 +279,7 @@ fringes become more clearly defined.</p>
 
   <div role="contentinfo">
     <p>&#169; Copyright 2017, Fred van Goor.
-      <span class="lastupdated">Last updated on Feb 26, 2026.
+      <span class="lastupdated">Last updated on Dec 18, 2026.
       </span></p>
   </div>
 

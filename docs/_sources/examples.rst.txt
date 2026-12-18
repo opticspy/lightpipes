@@ -109,6 +109,15 @@ non-diffracting Bessel beam.
      Gain
      Lens
      Intensity
+
+Non-diffractive parabolic beam.
+*******************************
+
+.. toctree::
+   :maxdepth: 1
+   
+   parabolic_beam
+
      
 Laser examples.
 ***************

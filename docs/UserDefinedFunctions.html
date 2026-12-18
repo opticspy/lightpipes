@@ -154,7 +154,7 @@ from<span class="w"> </span>MyFunctions.MyLightPipesFunctions<span class="w"> </
 <p><strong>Windows:</strong></p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>&gt;&gt;&gt;<span class="w"> </span>import<span class="w"> </span>site
 &gt;&gt;&gt;<span class="w"> </span>site.getsitepackages<span class="o">()</span>
-<span class="o">[</span><span class="s1">&#39;C:\\Users\\Fred\\AppData\\Local\\Programs\\Python\\Python37&#39;</span>,<span class="w"> </span><span class="s1">&#39;C:\\Users\\Fred\\AppData\\Local\\Programs\\Python\\Python37\\lib\\site-packages&#39;</span><span class="o">]</span>
+<span class="o">[</span><span class="s1">'C:\\Users\\Fred\\AppData\\Local\\Programs\\Python\\Python37'</span>,<span class="w"> </span><span class="s1">'C:\\Users\\Fred\\AppData\\Local\\Programs\\Python\\Python37\\lib\\site-packages'</span><span class="o">]</span>
 &gt;&gt;&gt;<span class="w"> </span>print<span class="o">(</span>site.getsitepackages<span class="o">()[</span><span class="m">1</span><span class="o">])</span>
 C:<span class="se">\U</span>sers<span class="se">\F</span>red<span class="se">\A</span>ppData<span class="se">\L</span>ocal<span class="se">\P</span>rograms<span class="se">\P</span>ython<span class="se">\P</span>ython37<span class="se">\l</span>ib<span class="se">\s</span>ite-packages
 &gt;&gt;&gt;
@@ -163,14 +163,14 @@ C:<span class="se">\U</span>sers<span class="se">\F</span>red<span class="se">\A
 <p><strong>Mac:</strong></p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>&gt;&gt;&gt;<span class="w"> </span>import<span class="w"> </span>site
 &gt;&gt;&gt;<span class="w"> </span>site.getsitepackages<span class="o">()</span>
-<span class="o">[</span><span class="s1">&#39;/Library/Frameworks/Python.framework/Versions/3.7/lib/python3.7/site-packages&#39;</span><span class="o">]</span>
+<span class="o">[</span><span class="s1">'/Library/Frameworks/Python.framework/Versions/3.7/lib/python3.7/site-packages'</span><span class="o">]</span>
 &gt;&gt;&gt;
 </pre></div>
 </div>
 <p><strong>Linux (ubuntu):</strong></p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>&gt;&gt;&gt;<span class="w"> </span>import<span class="w"> </span>site
 &gt;&gt;&gt;<span class="w"> </span>site.getsitepackages<span class="o">()</span>
-<span class="o">[</span><span class="s1">&#39;/usr/local/lib/python3.6/dist-packages&#39;</span>,<span class="w"> </span><span class="s1">&#39;/usr/lib/python3/dist-packages&#39;</span>,<span class="w"> </span><span class="s1">&#39;/usr/lib/python3.6/dist-packages&#39;</span><span class="o">]</span>
+<span class="o">[</span><span class="s1">'/usr/local/lib/python3.6/dist-packages'</span>,<span class="w"> </span><span class="s1">'/usr/lib/python3/dist-packages'</span>,<span class="w"> </span><span class="s1">'/usr/lib/python3.6/dist-packages'</span><span class="o">]</span>
 &gt;&gt;&gt;<span class="w"> </span>print<span class="o">(</span>site.getsitepackages<span class="o">()[</span><span class="m">1</span><span class="o">])</span>
 /usr/lib/python3/dist-packages
 &gt;&gt;&gt;
@@ -182,7 +182,7 @@ C:<span class="se">\U</span>sers<span class="se">\F</span>red<span class="se">\A
 <li><dl>
 <dt>Write the code.</dt><dd><p>For example write the code for a <em>cylindrical lens</em> and put it in the <em>userfunc.py</em> file:</p>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>def<span class="w"> </span>CylindricalLens<span class="o">(</span>Fin,f,x_shift<span class="o">=</span><span class="m">0</span>.0,y_shift<span class="o">=</span><span class="m">0</span>.0,angle<span class="o">=</span><span class="m">0</span>.0<span class="o">)</span>:
-<span class="w">    </span><span class="s2">&quot;&quot;&quot;</span>
+<span class="w">    </span><span class="s2">"""</span>
 <span class="s2">    *Inserts a cylindrical lens in the field*</span>
 
 <span class="s2">    :param Fin: input field</span>
@@ -207,7 +207,7 @@ C:<span class="se">\U</span>sers<span class="se">\F</span>red<span class="se">\A
 <span class="s2">    .. seealso::</span>
 
 <span class="s2">        * :ref:`Examples: Transformation of high order Gauss modes &lt;Transformation of high order Gauss modes.&gt;`</span>
-<span class="s2">    &quot;&quot;&quot;</span>
+<span class="s2">    """</span>
 <span class="w">    </span><span class="nv">Fout</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>Field.copy<span class="o">(</span>Fin<span class="o">)</span>
 <span class="w">    </span><span class="nv">k</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="m">2</span>*_np.pi/Fout.lam
 <span class="w">    </span>yy,<span class="w"> </span><span class="nv">xx</span><span class="w"> </span><span class="o">=</span><span class="w"> </span>Fout.mgrid_cartesian
@@ -237,9 +237,9 @@ Find the Python list and add your function to the list:</p>
 <span class="w">    </span>.
 <span class="c1">#User defined functions from userfunc.py:</span>
 __all__.extend<span class="o">([</span>
-<span class="w">    </span><span class="s1">&#39;FieldArray2D&#39;</span>,
-<span class="w">    </span><span class="s1">&#39;RowOfFields&#39;</span>,
-<span class="w">    </span><span class="s1">&#39;CylindricalLens&#39;</span>,<span class="w"> </span><span class="c1"># user defined function added at June 9, 2020 by Fred.</span>
+<span class="w">    </span><span class="s1">'FieldArray2D'</span>,
+<span class="w">    </span><span class="s1">'RowOfFields'</span>,
+<span class="w">    </span><span class="s1">'CylindricalLens'</span>,<span class="w"> </span><span class="c1"># user defined function added at June 9, 2020 by Fred.</span>
 <span class="w">    </span><span class="o">])</span>
 <span class="w">    </span>.
 <span class="w">    </span>.
@@ -277,7 +277,7 @@ __all__.extend<span class="o">([</span>
 
   <div role="contentinfo">
     <p>&#169; Copyright 2017, Fred van Goor.
-      <span class="lastupdated">Last updated on Feb 26, 2026.
+      <span class="lastupdated">Last updated on Dec 18, 2026.
       </span></p>
   </div>
 
