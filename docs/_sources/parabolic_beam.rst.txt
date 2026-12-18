@@ -101,15 +101,15 @@ The script below generates an even Parabolic-Gauss beam (:math:`a = 2.0`) at :ma
        F = Forvard(dz, F)
        z += dz
 
-   ani = animation.ArtistAnimation(fig, ims, interval=50, blit=True, repeat_delay=1000)
+   ani = animation.ArtistAnimation(fig, ims, interval=50, blit=False, repeat_delay=1000)
    # ani.save("parabolic_beam_self_healing.mp4", writer='ffmpeg', fps=20)
    plt.show()
 
-Self-healing Airy beam.
------------------------
+Self-healing Parabolic beam.
+----------------------------
 
 In the video below we demonstrate the self-healing feature of parabolic beams. 
-A 0.6 mm diameter disk is placed in the path of the main lobe at z = 20 cm. After disturbing the beam, the beam's shape recovers.
+A 1.2 mm diameter disk is placed in the path of the main lobe at z = 20 cm. After disturbing the beam, the beam's shape recovers.
 
 .. raw:: html
 
