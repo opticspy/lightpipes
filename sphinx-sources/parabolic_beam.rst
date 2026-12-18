@@ -167,7 +167,7 @@ A 1.2 mm diameter disk is placed in the path of the main lobe at z = 20 cm. Afte
 References
 ----------
 
-1. **Theoretical foundation:** M. A. Bandres, J. C. Gutiérrez-Vega, and S. Chávez-Cerda, *"Parabolic nondiffracting optical wave fields,"* Optics Letters **29**(1), 44–46 (2004).
-2. **First experimental observation:** C. López-Mariscal, M. A. Bandres, J. C. Gutiérrez-Vega, and S. Chávez-Cerda, *"Observation of parabolic nondiffracting optical fields,"* Optics Express **13**(7), 2364–2369 (2005).
-3. **Parabolic-Gauss beams (Helmholtz-Gauss family):** J. C. Gutiérrez-Vega and M. A. Bandres, *"Helmholtz–Gauss waves,"* Journal of the Optical Society of America A **22**(2), 289–298 (2005).
+1. **Theoretical foundation:** M. A. Bandres, J. C. Gutiérrez-Vega, and S. Chávez-Cerda, *"Parabolic nondiffracting optical wave fields,"* Optics Letters **29** (1), 44–46 (2004).
+2. **First experimental observation:** C. López-Mariscal, M. A. Bandres, J. C. Gutiérrez-Vega, and S. Chávez-Cerda, *"Observation of parabolic nondiffracting optical fields,"* Optics Express **13** (7), 2364–2369 (2005).
+3. **Parabolic-Gauss beams (Helmholtz-Gauss family):** J. C. Gutiérrez-Vega and M. A. Bandres, *"Helmholtz–Gauss waves,"* Journal of the Optical Society of America A **22** (2), 289–298 (2005).
 4. **Laser cavity generation:** Y.-H. Hsieh *et al.*, *"On-demand generation of nondiffracting Helmholtz–Gauss laser beams,"* Scientific Reports **15**, 14974 (2025).
