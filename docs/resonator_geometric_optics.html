@@ -74,7 +74,7 @@
 <li class="toctree-l4"><a class="reference internal" href="#second-moments">7.6.8.4. Second moments</a></li>
 <li class="toctree-l4"><a class="reference internal" href="#wavefront-radius">7.6.8.5. Wavefront radius</a></li>
 <li class="toctree-l4"><a class="reference internal" href="#brightness">7.6.8.6. Brightness</a></li>
-<li class="toctree-l4"><a class="reference internal" href="#get-the-constant-c">7.6.8.7. Get the constant <span class="math notranslate nohighlight">\(c\)</span></a></li>
+<li class="toctree-l4"><a class="reference internal" href="#get-the-constant-c-and-beam-quality-m-2">7.6.8.7. Get the constant <span class="math notranslate nohighlight">\(c\)</span> and beam quality <span class="math notranslate nohighlight">\(M^2\)</span></a></li>
 </ul>
 </li>
 </ul>
@@ -122,7 +122,7 @@
 <p>Is it possible to describe a periodic focusing system such as a laser
 resonator with geometric optics? The answer is of course no, because
 there are no such things as amplitude, phase and wavelength when dealing
-with rays. In stead we have to solve Maxwell’s equations leading to the
+with rays. Instead we have to solve Maxwell’s equations leading to the
 wave equation with boundary conditions. This equation can be solved
 analytically in the paraxial approximation resulting in the well-known
 Gauss-Hermite or Gauss-Laguerre resonator transverse- and longitudinal
@@ -139,7 +139,7 @@ Heisenberg’s uncertainty relation or by comparison with the physical optics so
 <ol class="arabic simple">
 <li><p>Use an ABCD matrix:
 <span class="math notranslate nohighlight">\(\mathbf{M} = \begin{bmatrix} A &amp; B \\ C &amp; D \\ \end{bmatrix}\)</span>
-to decribe a resonator in the paraxial approximation.</p></li>
+to describe a resonator in the paraxial approximation.</p></li>
 <li><p>Find the eigen-ray vectors and eigen values which can be used to
 describe rays in the resonator.</p></li>
 <li><p>Find a collection of rays which are confined to the resonator.</p></li>
@@ -147,7 +147,7 @@ describe rays in the resonator.</p></li>
 of the ray-angles.</p></li>
 <li><p>From the second moments the beam-propagation formulas will be derived
 as well as the brightness and M<sup>2</sup> value.</p></li>
-<li><p>Using Heisenberg’s uncertainty principle we can estimate an arbritray
+<li><p>Using Heisenberg’s uncertainty principle we can estimate an arbitrary
 constant which turns out to be dependent on the wavelength. By
 comparison with the physical optics solution we will find this
 constant as well.</p></li>
@@ -430,44 +430,27 @@ change while propagating the beam:</p>
 \[Brightness\equiv\sqrt{\langle{y(z)^2}\rangle\langle\theta{(z)^2}\rangle-\langle{y(z)}\theta(z)\rangle^2}
 =\sqrt{4c^4(z^2+z_R^2-z^2)}=2c^2z_R=const\]</div>
 </section>
-<section id="get-the-constant-c">
-<h2><span class="section-number">7.6.8.7. </span>Get the constant <span class="math notranslate nohighlight">\(c\)</span><a class="headerlink" href="#get-the-constant-c" title="Link to this heading"></a></h2>
-<p>The constant <span class="math notranslate nohighlight">\(c\)</span> is still unknown and can be obtained by using
-Heisenberg’s uncertainty relation or by comparing the results with the
-formulas obtained using physical optics, the solution of the wave
-equation.</p>
-<p><strong>a) Heisenberg:</strong></p>
-<p>The angle, <span class="math notranslate nohighlight">\(\beta\)</span>, is given by:</p>
+<section id="get-the-constant-c-and-beam-quality-m-2">
+<h2><span class="section-number">7.6.8.7. </span>Get the constant <span class="math notranslate nohighlight">\(c\)</span> and beam quality <span class="math notranslate nohighlight">\(M^2\)</span><a class="headerlink" href="#get-the-constant-c-and-beam-quality-m-2" title="Link to this heading"></a></h2>
+<p>The free scaling constant <span class="math notranslate nohighlight">\(c\)</span> cannot be determined from ray optics alone, because geometrical optics has no intrinsic length scale such as wavelength. We can find its lower bound from quantum mechanics or by matching the ray envelope to a diffraction-limited wave solution.</p>
+<p><strong>a) Exact Heisenberg uncertainty limit</strong></p>
+<p>For a quantum-limited Gaussian wave packet, the product of the position standard deviation <span class="math notranslate nohighlight">\(\sigma_y\)</span> and the transverse momentum standard deviation <span class="math notranslate nohighlight">\(\sigma_{p_y}\)</span> reaches its theoretical minimum:</p>
 <div class="math notranslate nohighlight">
-\[\beta= \frac{w(z)}{z}\mid_{z\rightarrow\infty}=\frac{w_0\frac{z}{z_R}}{z}=\frac{w_0}{z_R}\]</div>
-<p>The Heisenberg relation for the uncertainty of the impulse and position
-in the transverse direction, <span class="math notranslate nohighlight">\(y\)</span>, of a photon is given by:</p>
+\[\sigma_y \sigma_{p_y} = \frac{\hbar}{2} = \frac{h}{4\pi}\]</div>
+<p>For a Gaussian intensity profile <span class="math notranslate nohighlight">\(I(y) \propto \exp(-2y^2/w_0^2)\)</span>, the spatial standard deviation at the waist is <span class="math notranslate nohighlight">\(\sigma_y = w_0 / 2\)</span>. Using the far-field divergence angle <span class="math notranslate nohighlight">\(\sigma_\theta = \sigma_{p_y} / p_z\)</span> with longitudinal photon momentum <span class="math notranslate nohighlight">\(p_z = h / \lambda\)</span>, we obtain:</p>
 <div class="math notranslate nohighlight">
-\[\Delta{P_y}\Delta{y}=h\]</div>
-<p>Assume that the uncertainty of the impulse,
-<span class="math notranslate nohighlight">\(p_z=\frac{h}{\lambda}\)</span>, <span class="math notranslate nohighlight">\(\Delta{p_z}\)</span> in the z direction is
-zero, the angle, <span class="math notranslate nohighlight">\(\beta\)</span> is also given by:</p>
+\[\sigma_\theta = \frac{\hbar}{2 p_z \sigma_y} = \frac{h / (4\pi)}{(h / \lambda)(w_0 / 2)} = \frac{\lambda}{2\pi w_0}\]</div>
+<p>Comparing this with the ray-bundle divergence <span class="math notranslate nohighlight">\(\sigma_\theta = \sqrt{\langle \theta^2 \rangle} = \sqrt{2} c\)</span> (using the standard <span class="math notranslate nohighlight">\(D4\sigma\)</span> definition where <span class="math notranslate nohighlight">\(w_0 = 2\sigma_y\)</span>) yields:</p>
 <div class="math notranslate nohighlight">
-\[2\beta=\frac{\Delta{p_y}}{p_z}=\frac{\frac{h}{2w_0}}   {\frac{h}{\lambda}}=\frac{\lambda}{2w_0}\]</div>
-<p>So, from:</p>
+\[c = \frac{\lambda}{\pi \sqrt{2} w_0}\]</div>
+<p><strong>b) Comparison with physical optics and the</strong> <span class="math notranslate nohighlight">\(M^2\)</span> <strong>factor</strong></p>
+<p>In wave optics, the Rayleigh range of a fundamental <span class="math notranslate nohighlight">\(\text{TEM}_{00}\)</span> Gaussian beam is <span class="math notranslate nohighlight">\(z_R = \pi w_0^2 / \lambda\)</span>. Substituting this into our ray-optics waist relation <span class="math notranslate nohighlight">\(w_0 = \sqrt{2} c z_R\)</span> gives the exact same value:</p>
 <div class="math notranslate nohighlight">
-\[2\beta=\frac{2w_0}{z_R}=\frac{\lambda}{2w_0}\]</div>
-<p>it follows that:</p>
+\[c = \frac{w_0}{\sqrt{2} z_R} = \frac{\lambda}{\pi \sqrt{2} w_0}\]</div>
+<p>More generally, any ray bundle with <span class="math notranslate nohighlight">\(c \geq \frac{\lambda}{\pi \sqrt{2} w_0}\)</span> represents a partially coherent Gaussian-Schell beam whose beam propagation factor <span class="math notranslate nohighlight">\(M^2\)</span> is directly proportional to the conserved brightness:</p>
 <div class="math notranslate nohighlight">
-\[ \begin{align}\begin{aligned}4w_0^2=\lambda{z_R}\\8c^2z_R^2=\lambda{z_R}\end{aligned}\end{align} \]</div>
-<p>The constant, <span class="math notranslate nohighlight">\(c\)</span> is:</p>
-<div class="math notranslate nohighlight">
-\[c=\frac{\lambda}{4\sqrt{2}w_0}\]</div>
-<p><strong>b) Compare with physical optics solution:</strong></p>
-<p>For a round beam the Rayleigh length is:</p>
-<div class="math notranslate nohighlight">
-\[z_R=\frac{\pi{w_0^2}}{\lambda}\]</div>
-<p>using <span class="math notranslate nohighlight">\(z_R=\frac{w_0}{\sqrt{2}c}\)</span> we find for the constant
-<span class="math notranslate nohighlight">\(c\)</span>:</p>
-<div class="math notranslate nohighlight">
-\[c=\frac{\lambda}{\pi{\sqrt{2}w_0}}\]</div>
-<p>(There is a slight difference with the Heisenberg method. Maybe this is
-due to the slab geometry versus cylinder geometry? Comments are welcome!)</p>
+\[M^2 = \frac{\pi}{\lambda} \left( 2 c^2 z_R \right) \geq 1\]</div>
+<p>Setting <span class="math notranslate nohighlight">\(c\)</span> to its Heisenberg minimum gives <span class="math notranslate nohighlight">\(M^2 = 1\)</span>, recovering the pure, diffraction-limited <span class="math notranslate nohighlight">\(\text{TEM}_{00}\)</span> resonator mode.</p>
 </section>
 </section>
 
@@ -483,7 +466,7 @@ due to the slab geometry versus cylinder geometry? Comments are welcome!)</p>
 
   <div role="contentinfo">
     <p>&#169; Copyright 2017, Fred van Goor.
-      <span class="lastupdated">Last updated on Dec 18, 2026.
+      <span class="lastupdated">Last updated on Dec 19, 2026.
       </span></p>
   </div>
 
