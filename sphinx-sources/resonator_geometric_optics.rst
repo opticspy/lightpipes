@@ -21,7 +21,7 @@ analytically in the paraxial approximation resulting in the well-known
 Gauss-Hermite or Gauss-Laguerre resonator transverse- and longitudinal
 resonator modes.
 
-Yet, as will be shown in the following paragraphs, it has sense to find
+Yet, as will be shown in the following paragraphs, it makes sense to find
 the rays that can be confined in a stable resonator applying Snell’s law
 for small angles. As will be shown, all the well-known formulas
 describing the characteristic properties of the fundamental mode of an
