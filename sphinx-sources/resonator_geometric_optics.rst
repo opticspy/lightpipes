@@ -436,22 +436,22 @@ the figure it follows that:
 
 .. math:: \beta=\frac{dw(z)}{dz}=\frac{w(z)}{Radius(z)}
 
-.. math:: \frac{dw(z)^2}{dz}=2w\frac{dw}{dz}=2w(z)\frac{w(z)}{Radius(z)}=2\frac{\langle{y(z)^2}\rangle}{Radius(z)}
+.. math:: \frac{dw(z)^2}{dz}=2w\frac{dw}{dz}=2w(z)\frac{w(z)}{Radius(z)}=8\frac{\langle{y(z)^2}\rangle}{Radius(z)}
 
 Also:
 
 .. math::
 
 
-   \frac{d{w(z)^2}}{dz}=\frac{d}{dz}[2c^2(z^2+z_R^2)]=4c^2z=2\langle{y(z)}\theta(z)\rangle
+   \frac{d{w(z)^2}}{dz}=\frac{d}{dz}[8c^2(z^2+z_R^2)]=16c^2z=2\langle{y(z)}\theta(z)\rangle
 
 So, we find for the radius of the wavefront at large values of z:
 
 .. math::
 
 
-   Radius(z)=\frac{\langle{y(z)^2}\rangle}{\langle{y(z)\theta(z)}\rangle}=\frac{w_0^2(1+\frac{z^2}{z_R^2})}{2c^2z}
-   =\frac{2c^2(z^2+z_R^2)}{2c^2z}=z(1+\frac{z_R^2}{z^2})
+   Radius(z)=\frac{\langle{4y(z)^2}\rangle}{\langle{y(z)\theta(z)}\rangle}=\frac{w_0^2(1+\frac{z^2}{z_R^2})}{2c^2z}
+   =\frac{8c^2(z^2+z_R^2)}{2c^2z}=4z(1+\frac{z_R^2}{z^2})
 
 .. figure:: _static/geometric_laser_fig2.png
 
