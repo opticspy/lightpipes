@@ -393,17 +393,17 @@ The second moments at :math:`z` are now:
 .. math::
 
 
-   \langle{y(z)^2}\rangle=2c^2(z^2+z_R^2)\equiv{w(z)^2}\\
+   \langle{y(z)^2}\rangle=2c^2(z^2+z_R^2)\equiv{\left(\frac{w(z)}{2}\right)^2}\\
    \langle\theta(z)^2\rangle=2c^2\\
    \langle{y(z)}\theta(z)\rangle=2c^2z
 
-With :math:`w_0\equiv{w(0)}=\sqrt{2}cz_R` we define the beam waist
+With :math:`w_0\equiv{w(0)}=2\sqrt{2}cz_R` we define the beam waist
 :math:`w_0` at :math:`z=0`. The size of the beam at a distance,
 :math:`z`, from the waist is:
 
 .. math::
 
-   w(z)^2=2c^2z_R^2\left(1+\frac{z^2}{z_R^2}\right)
+   w(z)^2=8c^2z_R^2\left(1+\frac{z^2}{z_R^2}\right)
 
 or:
 
@@ -419,7 +419,7 @@ equations. Also, the beam-area doubles when propagating a distance,
 
 .. math::
 
-   w(z_R)^2=2c^2z_R^2(1+1)=2w_0^2
+   w(z_R)^2=8c^2z_R^2(1+1)=2w_0^2
 
 according to the definition of the Rayleigh length. The beam size,
 :math:`w(z)`, is also plotted in the figure below executing the same Python script as before but now with the second moments included (black dashed curves). 
