@@ -413,11 +413,10 @@ the figure it follows that:</p>
 \[\frac{dw(z)^2}{dz}=2w\frac{dw}{dz}=2w(z)\frac{w(z)}{Radius(z)}=8\frac{\langle{y(z)^2}\rangle}{Radius(z)}\]</div>
 <p>Also:</p>
 <div class="math notranslate nohighlight">
-\[\frac{d{w(z)^2}}{dz}=\frac{d}{dz}[8c^2(z^2+z_R^2)]=16c^2z=2\langle{y(z)}\theta(z)\rangle\]</div>
+\[\frac{dw(z)^2}{dz} = \frac{d}{dz}[8c^2(z^2+z_R^2)] = 16c^2z = 8\langle y(z)\theta(z) \rangle\]</div>
 <p>So, we find for the radius of the wavefront at large values of z:</p>
 <div class="math notranslate nohighlight">
-\[Radius(z)=\frac{\langle{4y(z)^2}\rangle}{\langle{y(z)\theta(z)}\rangle}=\frac{w_0^2(1+\frac{z^2}{z_R^2})}{2c^2z}
-=\frac{8c^2(z^2+z_R^2)}{2c^2z}=4z(1+\frac{z_R^2}{z^2})\]</div>
+\[\text{Radius}(z) = \frac{8\langle y(z)^2 \rangle}{8\langle y(z)\theta(z) \rangle} = \frac{8c^2(z^2+z_R^2)}{8c^2z} = z\left(1 + \frac{z_R^2}{z^2}\right)\]</div>
 <figure class="align-default">
 <img alt="_images/geometric_laser_fig2.png" src="_images/geometric_laser_fig2.png" />
 </figure>
@@ -442,14 +441,14 @@ change while propagating the beam:</p>
 \[\sigma_\theta = \frac{\hbar}{2 p_z \sigma_y} = \frac{h / (4\pi)}{(h / \lambda)(w_0 / 2)} = \frac{\lambda}{2\pi w_0}\]</div>
 <p>Comparing this with the ray-bundle divergence <span class="math notranslate nohighlight">\(\sigma_\theta = \sqrt{\langle \theta^2 \rangle} = \sqrt{2} c\)</span> (using the standard <span class="math notranslate nohighlight">\(D4\sigma\)</span> definition where <span class="math notranslate nohighlight">\(w_0 = 2\sigma_y\)</span>) yields:</p>
 <div class="math notranslate nohighlight">
-\[c = \frac{\lambda}{\pi \sqrt{2} w_0}\]</div>
+\[c = \frac{\lambda}{2\pi\sqrt{2}\,w_0}\]</div>
 <p><strong>b) Comparison with physical optics and the</strong> <span class="math notranslate nohighlight">\(M^2\)</span> <strong>factor</strong></p>
-<p>In wave optics, the Rayleigh range of a fundamental <span class="math notranslate nohighlight">\(\text{TEM}_{00}\)</span> Gaussian beam is <span class="math notranslate nohighlight">\(z_R = \pi w_0^2 / \lambda\)</span>. Substituting this into our ray-optics waist relation <span class="math notranslate nohighlight">\(w_0 = \sqrt{2} c z_R\)</span> gives the exact same value:</p>
+<p>In wave optics, the Rayleigh range of a fundamental <span class="math notranslate nohighlight">\(\text{TEM}_{00}\)</span> Gaussian beam is <span class="math notranslate nohighlight">\(z_R = \pi w_0^2 / \lambda\)</span>. Substituting this into our ray-optics waist relation <span class="math notranslate nohighlight">\(w_0 = 2\sqrt{2} c z_R\)</span> gives the exact same value:</p>
 <div class="math notranslate nohighlight">
-\[c = \frac{w_0}{\sqrt{2} z_R} = \frac{\lambda}{\pi \sqrt{2} w_0}\]</div>
-<p>More generally, any ray bundle with <span class="math notranslate nohighlight">\(c \geq \frac{\lambda}{\pi \sqrt{2} w_0}\)</span> represents a partially coherent Gaussian-Schell beam whose beam propagation factor <span class="math notranslate nohighlight">\(M^2\)</span> is directly proportional to the conserved brightness:</p>
+\[c = \frac{w_0}{2\sqrt{2}\,z_R} = \frac{\lambda}{2\pi\sqrt{2}\,w_0}\]</div>
+<p>More generally, any ray bundle with <span class="math notranslate nohighlight">\(c \geq \frac{\lambda}{2\pi \sqrt{2} w_0}\)</span> represents a partially coherent Gaussian-Schell beam whose beam propagation factor <span class="math notranslate nohighlight">\(M^2\)</span> is directly proportional to the conserved brightness:</p>
 <div class="math notranslate nohighlight">
-\[M^2 = \frac{\pi}{\lambda} \left( 2 c^2 z_R \right) \geq 1\]</div>
+\[M^2 = \frac{4\pi}{\lambda}\left(2c^2 z_R\right) \geq 1\]</div>
 <p>Setting <span class="math notranslate nohighlight">\(c\)</span> to its Heisenberg minimum gives <span class="math notranslate nohighlight">\(M^2 = 1\)</span>, recovering the pure, diffraction-limited <span class="math notranslate nohighlight">\(\text{TEM}_{00}\)</span> resonator mode.</p>
 </section>
 </section>

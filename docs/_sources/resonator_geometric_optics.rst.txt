@@ -441,17 +441,16 @@ the figure it follows that:
 Also:
 
 .. math::
+   
+   \frac{dw(z)^2}{dz} = \frac{d}{dz}[8c^2(z^2+z_R^2)] = 16c^2z = 8\langle y(z)\theta(z) \rangle
 
-
-   \frac{d{w(z)^2}}{dz}=\frac{d}{dz}[8c^2(z^2+z_R^2)]=16c^2z=2\langle{y(z)}\theta(z)\rangle
 
 So, we find for the radius of the wavefront at large values of z:
 
 .. math::
+   
+   \text{Radius}(z) = \frac{8\langle y(z)^2 \rangle}{8\langle y(z)\theta(z) \rangle} = \frac{8c^2(z^2+z_R^2)}{8c^2z} = z\left(1 + \frac{z_R^2}{z^2}\right)
 
-
-   Radius(z)=\frac{\langle{4y(z)^2}\rangle}{\langle{y(z)\theta(z)}\rangle}=\frac{w_0^2(1+\frac{z^2}{z_R^2})}{2c^2z}
-   =\frac{8c^2(z^2+z_R^2)}{2c^2z}=4z(1+\frac{z_R^2}{z^2})
 
 .. figure:: _static/geometric_laser_fig2.png
 
@@ -490,21 +489,23 @@ For a Gaussian intensity profile :math:`I(y) \propto \exp(-2y^2/w_0^2)`, the spa
 Comparing this with the ray-bundle divergence :math:`\sigma_\theta = \sqrt{\langle \theta^2 \rangle} = \sqrt{2} c` (using the standard :math:`D4\sigma` definition where :math:`w_0 = 2\sigma_y`) yields:
 
 .. math::
+   
+   c = \frac{\lambda}{2\pi\sqrt{2}\,w_0}
 
-   c = \frac{\lambda}{\pi \sqrt{2} w_0}
 
 **b) Comparison with physical optics and the** :math:`M^2` **factor**
 
-In wave optics, the Rayleigh range of a fundamental :math:`\text{TEM}_{00}` Gaussian beam is :math:`z_R = \pi w_0^2 / \lambda`. Substituting this into our ray-optics waist relation :math:`w_0 = \sqrt{2} c z_R` gives the exact same value:
+In wave optics, the Rayleigh range of a fundamental :math:`\text{TEM}_{00}` Gaussian beam is :math:`z_R = \pi w_0^2 / \lambda`. Substituting this into our ray-optics waist relation :math:`w_0 = 2\sqrt{2} c z_R` gives the exact same value:
 
 .. math::
+   
+   c = \frac{w_0}{2\sqrt{2}\,z_R} = \frac{\lambda}{2\pi\sqrt{2}\,w_0}
 
-   c = \frac{w_0}{\sqrt{2} z_R} = \frac{\lambda}{\pi \sqrt{2} w_0}
-
-More generally, any ray bundle with :math:`c \geq \frac{\lambda}{\pi \sqrt{2} w_0}` represents a partially coherent Gaussian-Schell beam whose beam propagation factor :math:`M^2` is directly proportional to the conserved brightness:
+More generally, any ray bundle with :math:`c \geq \frac{\lambda}{2\pi \sqrt{2} w_0}` represents a partially coherent Gaussian-Schell beam whose beam propagation factor :math:`M^2` is directly proportional to the conserved brightness:
 
 .. math::
+   
+   M^2 = \frac{4\pi}{\lambda}\left(2c^2 z_R\right) \geq 1
 
-   M^2 = \frac{\pi}{\lambda} \left( 2 c^2 z_R \right) \geq 1
 
 Setting :math:`c` to its Heisenberg minimum gives :math:`M^2 = 1`, recovering the pure, diffraction-limited :math:`\text{TEM}_{00}` resonator mode.
