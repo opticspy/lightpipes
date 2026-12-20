@@ -682,10 +682,6 @@ References
 
 .. [#f4] N.N. Elkin, A.P. Napartovich, in “Applied optics of Lasers”, Moscow TsniiAtomInform, 66 (1989) (in Russian).
 
-.. [#f5] R. Bacarat, in “The Computer in Optical Research”, ed. B.R. Frieden, Springer Verlag, 72-75 (1980).
-
-.. [#f6] A.A. Samarskii, E.S. Nikolaev, Numerical Methods for Grid Equations, V.1, Direct methods, pp. 61-65, Birkhäuser Verlag (1989).
-
 .. [#f7] M. Born, E. Wolf, Principles of Optics, Pergamon, 464, 767-772 (1993).
 
 .. [#f8] D. Malacara, Optical shop testing, J. Wiley & Sons, (1992).

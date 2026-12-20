@@ -1,3 +1,6 @@
+.. _spot of poisson.:
+
+
 .. index::
    Poisson spot
    Arago spot

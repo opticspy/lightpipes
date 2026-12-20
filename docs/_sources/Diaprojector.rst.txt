@@ -11,7 +11,7 @@ Hier worden experimenten beschreven die met deze dia projector kunnen worden uit
 We projecteren onder andere een dia met de tekst, de “Magie van licht” op een scherm.
 Verder onderzoeken we de afbeeldingswet van de geometrische optica en bepalen de brandpuntsafstand van de afbeeldingslens.
 
-.. figure:: ./_static/opstelling.jpeg
+.. figure:: ./_static/opstelling.jpg
 
 In de natuurkunde maken we gebruik van natuurkunde wetten om een “theorie” te maken waarmee we voorspellingen kunnen doen. De theorie wordt daarna met een experiment getoetst om te kijken of de wetten goed zijn. Dit heet “wetenschap”. Hier gaan we dus een wetenschappelijk onderzoek doen!
 

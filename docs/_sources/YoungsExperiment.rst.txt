@@ -1,3 +1,6 @@
+.. _young's experiment.:
+
+
 .. Index::
     Two holes interferometer
     Young's interferometer

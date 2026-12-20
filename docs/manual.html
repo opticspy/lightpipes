@@ -1026,14 +1026,14 @@ field should be taken into account.</p>
 </section>
 <section id="zernike-polynomials">
 <h2><span class="section-number">6.6. </span>Zernike polynomials.<a class="headerlink" href="#zernike-polynomials" title="Link to this heading"></a></h2>
-<p>Any aberration in a circle can be decomposed over a sum of Zernike polynomials. Formulas given in <a class="footnote-reference brackets" href="#f7" id="id13" role="doc-noteref"><span class="fn-bracket">[</span>7<span class="fn-bracket">]</span></a> have been directly implemented in LightPipes. The command is called <a class="reference internal" href="command-reference.html#LightPipes.Zernike" title="LightPipes.Zernike"><code class="xref py py-func docutils literal notranslate"><span class="pre">Zernike</span></code></a> and accepts four command line arguments:</p>
+<p>Any aberration in a circle can be decomposed over a sum of Zernike polynomials. Formulas given in <a class="footnote-reference brackets" href="#f7" id="id13" role="doc-noteref"><span class="fn-bracket">[</span>5<span class="fn-bracket">]</span></a> have been directly implemented in LightPipes. The command is called <a class="reference internal" href="command-reference.html#LightPipes.Zernike" title="LightPipes.Zernike"><code class="xref py py-func docutils literal notranslate"><span class="pre">Zernike</span></code></a> and accepts four command line arguments:</p>
 <blockquote>
 <div><ol class="arabic simple">
-<li><p>The radial order n (first column in Table 13.2 <a class="footnote-reference brackets" href="#f8" id="id14" role="doc-noteref"><span class="fn-bracket">[</span>8<span class="fn-bracket">]</span></a> p. 465).</p></li>
+<li><p>The radial order n (first column in Table 13.2 <a class="footnote-reference brackets" href="#f8" id="id14" role="doc-noteref"><span class="fn-bracket">[</span>6<span class="fn-bracket">]</span></a> p. 465).</p></li>
 <li><p>The azimuthal order <span class="math notranslate nohighlight">\(m\)</span> , <span class="math notranslate nohighlight">\(|m| &lt;= n\)</span> , polynomials with negative <span class="math notranslate nohighlight">\(n\)</span> are rotated
 <span class="math notranslate nohighlight">\(90^{\circ}\)</span>  relative to the polynomials with positive n. For example <em>Zernike(5,3,1,1,Field)</em> gives
 the same aberration as <em>Zernike(5,-3,1,1,Field)</em>, but the last is rotated <span class="math notranslate nohighlight">\(90^{\circ}\)</span> .
-This index corresponds to the <span class="math notranslate nohighlight">\(n-2m\)</span> given in the third column of Table 13.2 in <a class="footnote-reference brackets" href="#f8" id="id15" role="doc-noteref"><span class="fn-bracket">[</span>8<span class="fn-bracket">]</span></a> , p. 465.</p></li>
+This index corresponds to the <span class="math notranslate nohighlight">\(n-2m\)</span> given in the third column of Table 13.2 in <a class="footnote-reference brackets" href="#f8" id="id15" role="doc-noteref"><span class="fn-bracket">[</span>6<span class="fn-bracket">]</span></a> , p. 465.</p></li>
 <li><p>The radius, R.</p></li>
 <li><p>The amplitude of aberration in radians at R.</p></li>
 </ol>
@@ -1594,24 +1594,14 @@ Mathematically, the <span class="math notranslate nohighlight">\(D4\sigma\)</spa
 <span class="backrefs">(<a role="doc-backlink" href="#id10">1</a>,<a role="doc-backlink" href="#id11">2</a>)</span>
 <p>N.N. Elkin, A.P. Napartovich, in “Applied optics of Lasers”, Moscow TsniiAtomInform, 66 (1989) (in Russian).</p>
 </aside>
-<aside class="footnote brackets" id="f5" role="doc-footnote">
-<span class="label"><span class="fn-bracket">[</span>5<span class="fn-bracket">]</span></span>
-<ol class="upperalpha simple" start="18">
-<li><p>Bacarat, in “The Computer in Optical Research”, ed. B.R. Frieden, Springer Verlag, 72-75 (1980).</p></li>
-</ol>
-</aside>
-<aside class="footnote brackets" id="f6" role="doc-footnote">
-<span class="label"><span class="fn-bracket">[</span>6<span class="fn-bracket">]</span></span>
-<p>A.A. Samarskii, E.S. Nikolaev, Numerical Methods for Grid Equations, V.1, Direct methods, pp. 61-65, Birkhäuser Verlag (1989).</p>
-</aside>
 <aside class="footnote brackets" id="f7" role="doc-footnote">
-<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id13">7</a><span class="fn-bracket">]</span></span>
+<span class="label"><span class="fn-bracket">[</span><a role="doc-backlink" href="#id13">5</a><span class="fn-bracket">]</span></span>
 <ol class="upperalpha simple" start="13">
 <li><p>Born, E. Wolf, Principles of Optics, Pergamon, 464, 767-772 (1993).</p></li>
 </ol>
 </aside>
 <aside class="footnote brackets" id="f8" role="doc-footnote">
-<span class="label"><span class="fn-bracket">[</span>8<span class="fn-bracket">]</span></span>
+<span class="label"><span class="fn-bracket">[</span>6<span class="fn-bracket">]</span></span>
 <span class="backrefs">(<a role="doc-backlink" href="#id14">1</a>,<a role="doc-backlink" href="#id15">2</a>)</span>
 <ol class="upperalpha simple" start="4">
 <li><p>Malacara, Optical shop testing, J. Wiley &amp; Sons, (1992).</p></li>
@@ -1633,7 +1623,7 @@ Mathematically, the <span class="math notranslate nohighlight">\(D4\sigma\)</spa
 
   <div role="contentinfo">
     <p>&#169; Copyright 2017, Fred van Goor.
-      <span class="lastupdated">Last updated on Dec 19, 2026.
+      <span class="lastupdated">Last updated on Dec 20, 2026.
       </span></p>
   </div>
 
